@@ -44,6 +44,8 @@ Saat tombol Tambah, Ubah, Hapus, atau Refresh diklik, tombol akan dinonaktifkan 
 ## Screenshot Aplikasi
 
 ![Tampilan Aplikasi Data Produk](Screenshot/Output.jpeg)
+![Tampilan Aplikasi Data Produk](Screenshot/Output1.jpeg)
+![Tampilan Aplikasi Data Produk](Screenshot/Output2.jpeg)
 
 ## Cara Menjalankan
 1. Pastikan MySQL sudah berjalan.
